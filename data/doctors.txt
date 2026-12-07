@@ -1,0 +1,5 @@
+DOC101,Rajesh Sharma,45,Male,9876543210,dr.rajesh@hospital.com,Medical Enclave, Delhi,CARDIOLOGY,MD, DM (Cardiology),18,120000.0,800,true,9AM - 5PM
+DOC102,Sunita Patel,40,Female,9876543211,dr.sunita@hospital.com,Civil Lines, Mumbai,NEUROLOGY,MBBS, MD, DM,14,110000.0,900,true,9AM - 5PM
+DOC103,Amit Verma,38,Male,9876543212,dr.amit@hospital.com,Sector 14, Gurgaon,GENERAL,MBBS, MD,10,80000.0,500,true,9AM - 5PM
+DOC104,Priya Nair,35,Female,9876543213,dr.priya@hospital.com,Koramangala, Bangalore,PEDIATRICS,MBBS, DCH,8,75000.0,600,true,9AM - 5PM
+DOC105,Vikram Malhotra,50,Male,9876543214,dr.vikram@hospital.com,Park Street, Kolkata,ORTHOPEDICS,MS (Ortho),22,130000.0,850,true,9AM - 5PM
