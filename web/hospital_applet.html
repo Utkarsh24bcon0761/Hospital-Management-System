@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Hospital Management System - Java Applet</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f9;
+            margin: 30px;
+        }
+        .container {
+            max-width: 650px;
+            margin: auto;
+            background: white;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        h2 { color: #0066cc; }
+        .info-box {
+            background: #e8f4fd;
+            border-left: 4px solid #0066cc;
+            padding: 10px 15px;
+            margin-bottom: 20px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Hospital Management System - Java Applet Demo</h2>
+        
+        <div class="info-box">
+            <strong>Syllabus Unit 5 Topic:</strong><br>
+            <em>"Applet class, Applet life-cycle, Passing parameters embedding in HTML"</em><br>
+            The parameters below are extracted at runtime by <code>HospitalApplet.init()</code> via <code>getParameter()</code>.
+        </div>
+
+        <!-- APPLET TAG WITH PARAMETERS EMBEDDED IN HTML -->
+        <applet code="hospital.gui.HospitalApplet.class" 
+                codebase="../bin" 
+                width="500" 
+                height="260">
+            <!-- Parameter 1: Hospital Name -->
+            <param name="hospitalName" value="Apollo Metro Multi-Speciality Hospital">
+            <!-- Parameter 2: Emergency Contact Hotline -->
+            <param name="emergencyContact" value="+91-1800-419-1066">
+            <!-- Parameter 3: City Location -->
+            <param name="city" value="New Delhi Central">
+
+            <!-- Fallback message for browsers without Java plugin support -->
+            <p style="color: red;">
+                Java Applets require a Java Plugin or the JDK <code>appletviewer</code> utility.<br>
+                To view: <code>appletviewer web/hospital_applet.html</code>
+            </p>
+        </applet>
+
+        <hr style="margin-top: 30px; border: none; border-top: 1px solid #ddd;">
+        <p style="font-size: 12px; color: #666;">
+            Note: For modern standalone desktop execution, use the full Swing GUI: <code>hospital.gui.HospitalGUI</code>.
+        </p>
+    </div>
+</body>
+</html>
